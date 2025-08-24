@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 💼 Job Application Tracker
 
 A comprehensive web application built with Python and Streamlit to optimize your job search process. Track applications, analyze patterns, generate cover letters, and never miss a follow-up!
@@ -246,3 +247,6 @@ In today's competitive job market, organization and data-driven decision making 
 The project showcases full-stack development skills while addressing a genuine professional need - making it a perfect portfolio piece that tells a compelling story about problem-solving and technical execution.
 
 **Start tracking your job applications today and turn your job search into a data-driven process!** 🚀
+=======
+# job-application-tracker
+>>>>>>> e42a2acd0a6c44fc7867230899b46a77b2b79da9
